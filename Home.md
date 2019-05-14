@@ -1,3 +1,3 @@
 Welcome to the CueScript wiki!
 
-Super Basic Scripts
+[Super Basic Scripts](https://github.com/JonathanILevi/CueScript/wiki/Basic)
