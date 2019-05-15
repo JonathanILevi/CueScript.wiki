@@ -38,3 +38,7 @@ Here is an example:
 : DoorBell
 ```
 
+When you launch Cue Script and load your script, it will wait for you to press go.
+After you press go it will play the first sound (doorbell in the example) and then wait for you to press go again.
+After you press go again it will play the second sound (knocking in the example) and then it will wait for you to press go again.
+And so forth.
